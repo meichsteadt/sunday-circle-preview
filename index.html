@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Sunday Circle — Preview</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-viewport="desktop">
+  <!-- Clean Feedback Preview Bar -->
+  <header class="proto-bar" aria-label="Preview mode switcher">
+    <div class="proto-bar__group">
+      <span class="proto-bar__brand">Sunday Circle</span>
+      <nav class="proto-tabs" role="tablist" aria-label="Feed layout">
+        <button type="button" class="proto-tab" role="tab" data-mode-btn="editorial" aria-selected="true">Editorial</button>
+        <button type="button" class="proto-tab" role="tab" data-mode-btn="immersive" aria-selected="false">Immersive</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Stage & Container-Query Viewport -->
+  <div class="proto-stage">
+    <div class="proto-viewport" id="proto-viewport">
+      <div id="app" class="app-root" data-feed-mode="editorial" data-landscape="ambient" data-view="room" data-sidebar-collapsed="false">
+        <div id="app-shell" class="app-shell"></div>
+        <div id="overlay-backdrop" class="b-backdrop" data-open="false" data-action="close-overlays"></div>
+        <section id="overlay-sheet" class="b-sheet" data-open="false" aria-label="Details"></section>
+        <aside id="overlay-left-drawer" class="b-drawer-left" data-open="false" aria-label="Room navigation"></aside>
+        <div id="overlay-settings" class="b-modal-wrap" data-open="false" data-action="modal-backdrop"></div>
+        <div id="overlay-composer" class="b-modal-wrap" data-open="false" data-action="composer-backdrop"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
